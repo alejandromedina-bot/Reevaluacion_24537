@@ -1,0 +1,12 @@
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\bin\Debug\Reevaluacion_24537.exe.config
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\bin\Debug\Reevaluacion_24537.exe
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\bin\Debug\Reevaluacion_24537.pdb
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\bin\Debug\Reevaluacion_24537.xml
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\obj\Debug\Reevaluacion_24537.vbprojAssemblyReference.cache
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\obj\Debug\Reevaluacion_24537.Form1.resources
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\obj\Debug\Reevaluacion_24537.Resources.resources
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\obj\Debug\Reevaluacion_24537.vbproj.GenerateResource.cache
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\obj\Debug\Reevaluacion_24537.vbproj.CoreCompileInputs.cache
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\obj\Debug\Reevaluacion_24537.exe
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\obj\Debug\Reevaluacion_24537.xml
+C:\Users\win409\Documents\Reevaluacion_24537\Reevaluacion_24537\Reevaluacion_24537\obj\Debug\Reevaluacion_24537.pdb
